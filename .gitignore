@@ -3,23 +3,23 @@
 *.tfstate
 *.tfstate.*
 crash.log
-terraform.tfvars
-.terraform.lock.hcl
+crash.*.log
+*.tfplan
+
+# Variables / secrets
+*.tfvars
+*.tfvars.json
+.env
 
 # Build artifacts
 build/
+*.zip
 
-# Python
-__pycache__/
-*.pyc
-
-# OS / editor
+# OS/editor
 .DS_Store
+Thumbs.db
 .vscode/
 .idea/
 
-# Logs / outputs
-invoke_out.json
-
-# Secrets
-.env
+# Backups
+*.bak

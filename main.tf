@@ -61,7 +61,6 @@ resource "aws_dynamodb_table" "leads" {
     type = "S"
   }
 
-  # handy for queries by "type" or "source" later if you add it in lambda
   global_secondary_index {
     name            = "gsi1"
     hash_key        = "sk"
@@ -98,7 +97,6 @@ resource "aws_iam_role_policy" "lambda_inline" {
   policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
-      # CloudWatch Logs
       {
         Effect = "Allow"
         Action = [
@@ -108,7 +106,6 @@ resource "aws_iam_role_policy" "lambda_inline" {
         ]
         Resource = "*"
       },
-      # DynamoDB write (MVP)
       {
         Effect = "Allow"
         Action = [
@@ -155,21 +152,19 @@ resource "aws_lambda_function" "agent" {
 
 # -------------------------
 # EventBridge schedule (2x/day)
-# NOTE: EventBridge uses UTC.
-# This is 9:00 AM ET and 9:00 PM ET during Standard Time (ET=UTC-5):
-# 9:00 AM ET  => 14:00 UTC
-# 9:00 PM ET  => 02:00 UTC
+# 10:00 AM ET  => 14:00 UTC
+# 6:00 PM ET   => 22:00 UTC
 # -------------------------
 resource "aws_cloudwatch_event_rule" "run_morning" {
   name                = "${local.name}-run-morning"
-  description         = "Run ${local.name} every morning (UTC cron)."
+  description         = "Run ${local.name} at 10:00 AM ET"
   schedule_expression = "cron(0 14 * * ? *)"
 }
 
 resource "aws_cloudwatch_event_rule" "run_evening" {
   name                = "${local.name}-run-evening"
-  description         = "Run ${local.name} every evening (UTC cron)."
-  schedule_expression = "cron(0 2 * * ? *)"
+  description         = "Run ${local.name} at 6:00 PM ET"
+  schedule_expression = "cron(0 22 * * ? *)"
 }
 
 resource "aws_cloudwatch_event_target" "target_morning" {

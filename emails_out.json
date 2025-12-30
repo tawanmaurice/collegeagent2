@@ -1,0 +1,364 @@
+﻿{
+    "Items": [
+        {
+            "created_at": {
+                "S": "2025-12-30T19:52:13.278990+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:52:13.278990+00:00#9ece7a3f-1fd8-4ccc-83a3-aa0718dcc7e7"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:51:13.260628+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:51:13.260628+00:00#e361abb6-aac2-4f52-8aad-db30b800a3c8"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:50:13.195088+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:50:13.195088+00:00#d4a4b769-1cbf-4479-9689-fbeb9fcdd6ec"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:49:13.210980+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:49:13.210980+00:00#4b66f51a-a309-4a36-866f-38badb680b08"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:48:13.097931+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:48:13.097931+00:00#bafdcf5c-c7ab-45f1-a8f8-f8ab437675f0"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:47:13.183293+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:47:13.183293+00:00#2eb46c22-71d7-4302-87da-ace60955dd32"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:46:13.253013+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:46:13.253013+00:00#c879cfc9-eedd-4e5e-9bee-400ecd6f12ff"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:45:13.204656+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:45:13.204656+00:00#dd1ae73e-d97b-4846-971d-0237c6115583"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:44:13.324038+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:44:13.324038+00:00#5859964c-0bb8-40fe-a514-b5c2ad3a9016"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:43:13.250200+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:43:13.250200+00:00#bf15ec9c-dc78-48fb-8ea6-41d9cbed14f7"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:42:13.126400+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:42:13.126400+00:00#947ff467-2e8a-4d12-aca2-472abd30eefe"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:41:13.266157+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:41:13.266157+00:00#c481a412-8779-4a8a-82bd-3b2948faeea7"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:40:13.170551+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:40:13.170551+00:00#cb605ffa-ebd7-43ca-bb5e-c00b40708fd9"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:39:13.301729+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:39:13.301729+00:00#4ea495ef-0b24-41c8-ad1f-a8ca75b24811"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:38:13.256599+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:38:13.256599+00:00#c74942f8-9de7-4df7-9ddf-5857218ddb2c"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:37:13.245203+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:37:13.245203+00:00#59e7d5e4-4447-4a57-b197-7a49ea194a27"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:36:13.285776+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:36:13.285776+00:00#352a2e55-85e3-4b69-b608-e98bc25cfbc8"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:35:13.255171+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:35:13.255171+00:00#ee76b8e9-57d1-4d7f-a3ea-7b21d6991144"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:34:13.177589+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:34:13.177589+00:00#961be821-7315-42b7-8400-d0e94b756e17"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:33:13.344905+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:33:13.344905+00:00#7bdbd936-6014-41db-a867-e055ac55809a"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:32:13.227275+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:32:13.227275+00:00#6c13a0fb-b421-46da-9d74-d75001ea0330"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:31:13.152068+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:31:13.152068+00:00#e559ecf7-16de-4329-84f2-732dbefde50b"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:30:13.220977+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:30:13.220977+00:00#de0b8752-29f6-487e-835e-5536f2a6c9d2"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:29:13.132160+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:29:13.132160+00:00#064c626a-7cc8-480f-ae38-ea195cf47e6b"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        },
+        {
+            "created_at": {
+                "S": "2025-12-30T19:28:13.302622+00:00"
+            },
+            "pk": {
+                "S": "VERTICAL#sga_cc#"
+            },
+            "sk": {
+                "S": "LEAD#2025-12-30T19:28:13.302622+00:00#1af787d5-ac00-4a7d-a8f1-3332dacf355c"
+            },
+            "source": {
+                "S": "mvp-placeholder"
+            }
+        }
+    ],
+    "Count": 25,
+    "ScannedCount": 25,
+    "LastEvaluatedKey": {
+        "sk": {
+            "S": "LEAD#2025-12-30T19:28:13.302622+00:00#1af787d5-ac00-4a7d-a8f1-3332dacf355c"
+        },
+        "pk": {
+            "S": "VERTICAL#sga_cc#"
+        }
+    }
+}
